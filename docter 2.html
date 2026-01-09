@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dr. Sarah Khan - Dentist</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main">
+    <h1>Doctor Profile</h1>
+
+    <img src="images/image 1.jpg" style="width:300px; border-radius:15px;">
+
+    <h2>Dr. Sarah Khan</h2>
+    <p><strong>Specialization:</strong> Dentist</p>
+    <p><strong>Experience:</strong> 8 Years</p>
+    <p><strong>Qualification:</strong> BDS, MDS</p>
+    <p><strong>About:</strong> Expert in cosmetic dentistry and painless dental treatments.</p>
+
+    <button onclick="openChat()">Chat with Doctor</button>
+</div>
+
+<!-- CHAT BOX -->
+<div id="chatBox" class="chat-box">
+    <div class="chat-header">
+        <span>Chat with Dr. Sarah Khan</span>
+        <button onclick="closeChat()">X</button>
+    </div>
+
+    <div id="chatMessages" class="chat-messages"></div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

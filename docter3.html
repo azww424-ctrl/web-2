@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dr.Azeem - ENT Specialist</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main">
+    <h1>Doctor Profile</h1>
+
+    <img src="images/image 3.jpg" style="width:300px; border-radius:15px;">
+
+    <h2>Dr. Aman Verma</h2>
+    <p><strong>Specialization:</strong> ENT Specialist</p>
+    <p><strong>Experience:</strong> 12 Years</p>
+    <p><strong>Qualification:</strong> MBBS, MS (ENT)</p>
+    <p><strong>About:</strong> Specialist in ear, nose, throat disorders and surgeries.</p>
+
+    <button onclick="openChat()">Chat with Doctor</button>
+</div>
+
+<!-- CHAT BOX -->
+<div id="chatBox" class="chat-box">
+    <div class="chat-header">
+        <span>Chat with Dr. Aman Verma</span>
+        <button onclick="closeChat()">X</button>
+    </div>
+
+    <div id="chatMessages" class="chat-messages"></div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
